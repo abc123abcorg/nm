@@ -1,4 +1,4 @@
-i will send you scripts
+
 
 A = np.array([
     [2.,1.,-1.],
